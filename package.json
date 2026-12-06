@@ -97,7 +97,7 @@
   "license": "MIT",
   "dependencies": {
     "@google/generative-ai": "^0.24.1",
-    "apify-client": "^2.24.0",
+    "apify-client": "^3.0.0",
     "cheerio": "^1.2.0",
     "cloakbrowser": "^0.5.7",
     "dotenv": "^17.0.0",
